@@ -7,13 +7,13 @@
 ### 这是一些对你有帮助的资源:
 **Arguments object**
 **Array.filter()**
-`function filterCallback(arr){`
-  `var args = [];`
-  `for(var i=0;i<arguments.length;i++){`
-    `args[i]= arguments[i];`
-    `return args;`
-  `}`
-  `}`
+`   ` function filterCallback(arr){``
+  ``    var args = [];``
+  ``    for(var i=0;i<arguments.length;i++){``
+    ``   args[i]= arguments[i];``
+    ``    return args;``
+  ``     }``
+  ``     }``
   `return arr.filter(filtered);`
 
   `var excludedItems = Array.prototype.slice.call(arguments, 1);`//与下面的函数等价，先用小学生的方式把思路提纲写出来，在动用函数代替 由简单到高级
