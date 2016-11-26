@@ -23,13 +23,15 @@ the code below is the result of reference from Rafase282,the version of mine is 
 
 
 
-`function bouncer(arr) {`
-`function filtered(element){`
-  `return Boolean(element);`
-`}`
-  `return arr.filter(filtered);`
-`}`
-`bouncer([7, "ate", "", false, 9]);`
+``function bouncer(arr) {``
+``function filtered(element){``
+  ``return Boolean(element);``
+``}``
+  ``return arr.filter(filtered);``
+``}``
+``bouncer([7, "ate", "", false, 9]);``
+
+***
 
 
 我刚开始试图用Boolean(arr[i]) 和for循环来创造一个新的数组。新数组包含原数组转换为布尔值之后的结果。再将新数组应用filter方法，结果一直报错newarr.filter newarr is not defined.或许我对于函数之间值的传递理解不够。
