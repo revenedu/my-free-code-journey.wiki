@@ -1,10 +1,10 @@
-金克斯的迫击炮！
+### 金克斯的迫击炮！
 
-实现一个摧毁(destroyer)函数，第一个参数是待摧毁的数组，其余的参数是待摧毁的值。
+### 实现一个摧毁(destroyer)函数，第一个参数是待摧毁的数组，其余的参数是待摧毁的值。
 
-当你完成不了挑战的时候，记得开大招'Read-Search-Ask'。
+### 当你完成不了挑战的时候，记得开大招'Read-Search-Ask'。
 
-这是一些对你有帮助的资源:
+### 这是一些对你有帮助的资源:
 **Arguments object**
 **Array.filter()**
 `function filterCallback(arr){`
