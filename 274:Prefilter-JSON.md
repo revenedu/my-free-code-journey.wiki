@@ -16,7 +16,7 @@
         `var html = "";`
 
         `// Only change code below this line.`
-        `json= json.filter(function(val){`
+        `json= json.filter(function(val){`//[ECMAScript 修改对象](http://www.w3school.com.cn/js/pro_js_object_modifying.asp)json.filter不是json对象原有的功能，而是通过ES6prototype属性添加上去的方法
           `return (val.id!==1);`
         `});`
         
